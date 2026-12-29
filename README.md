@@ -11,13 +11,18 @@ A homebrew demake of **Cuphead: Don't Deal With the Devil!** built in C (`devkit
 Download the latest `.nds` build from the **[Releases](https://github.com/BabyJimbo00/Cuphead-DS-Lite/releases)** tab.
 
 ### How to Play
-- **Real Nintendo DS / DS Lite / DSi / 3DS:** Copy the `.nds` file to your flashcart or SD card and launch it via **TWiLight Menu++** or your flashcart menu. *(Make sure NitroFS is supported; launch the `.nds` directly).*
+- **Real Nintendo DS / DS Lite (Primary Target):** Copy the `.nds` file to your flashcart microSD and launch it directly via Wood R4, YSMenu, TWiLight Menu++, or older flashcart kernels with DLDI (automatic NitroFS SD fallback included). Saves to `fat:/cuphead.sav`.
+- **Nintendo DSi & Nintendo 3DS (TWiLight Menu++):** Copy the `.nds` file to your SD card and launch it via **TWiLight Menu++**. Saves automatically to `sd:/cuphead.sav` (or `fat:/cuphead.sav` if forced to DS mode).
 - **Emulators:** Tested on **DeSmuME** and **melonDS**.
 
 ---
 
-## Current Features (V1.1)
+## Current Features (V1.1 — Hotfix)
 
+- **Latest Hotfix (DSi / 3DS / DS):**
+  - **Fixed `.sav` saving & loading on Nintendo DSi and Nintendo 3DS (TWiLight Menu++):** Automatically detects `sd:/` on DSi/3DS SD cards and `fat:/` on DS/DS Lite flashcarts, eliminating duplicate FAT initialization while keeping full **Nintendo DS / DS Lite** compatibility.
+  - **Old flashcart kernel compatibility:** Automatic NitroFS SD fallback when a flashcart kernel does not pass `argv[0]`.
+  - **Clean exit handling on DSi/3DS:** Cleanly stops audio, music streaming, and DMA when exiting back to the menu.
 - **Inkwell Isle I (Complete):**
   - All 5 bosses (**The Root Pack**, **Goopy Le Grande**, **Ribby & Croaks**, **Hilda Berg**, **Cagney Carnation**) across **Simple**, **Regular**, and **Expert** difficulties.
   - Both Run & Gun stages (**Forest Follies**, **Treetop Trouble**) with coins and **Pacifist (P)** rank.

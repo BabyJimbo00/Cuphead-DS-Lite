@@ -1,4 +1,4 @@
-# Cuphead DS Lite (Fan Demake)
+# Cuphead DS Lite
 
 A homebrew demake of **Cuphead: Don't Deal With the Devil!** built in C (`devkitARM` + `libnds`) to run natively on **Nintendo DS Lite** hardware (4 MB RAM, 60 FPS).
 

@@ -1,0 +1,13 @@
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+
+# Never commit ROM binaries or copyrighted assets to the git tree (use GitHub Releases if distributing builds)
+*.nds
+*.sav
+*.zip
+*.7z
+*.rar
